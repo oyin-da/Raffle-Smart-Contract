@@ -1,0 +1,11 @@
+[project]
+name = "stx-raffle"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.raffle]
+path = "contracts/raffle.clar"
+depends_on = []
